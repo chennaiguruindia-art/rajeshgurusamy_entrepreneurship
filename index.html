@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#10241F" />
+    <meta name="description"
+        content="Join Rajesh Gurusamy's live business consulting session for ₹199. Build a growth business, not a survival business." />
+    <title>Rajesh Gurusamy — Business Growth Live Session</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+    <header class="top">
+        <div class="wrap">
+            <div class="logotype">
+                <img src="./images/logo.png" alt="Rajesh Gurusamy — Entrepreneurial Mastery Workshop" />
+            </div>
+            <button class="hd-cta" onclick="openRegister()">RESERVE SEAT — ₹199</button>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="wrap">
+            <div class="badge-pill"><span class="dot"></span> 4 HRS LIVE ONLINE · 3.5 HRS + 30 MIN BONUS</div>
+            <h1>Join and become like the top 1% of <em>successful business owners</em> &amp; entrepreneurs.</h1>
+            <p class="sub">Before it's too late — the workshop that separates a survival business from a growth one.</p>
+            <div class="hero-cta-row">
+                <button class="btn-primary" onclick="openRegister()">Register now at ₹199</button>
+                <div class="price-tag"><s>₹1,999</s> <b>₹199</b> today only</div>
+            </div>
+
+            <div class="chart-card">
+                <div class="chart-label"><span>REVENUE TRAJECTORY — GROWTH VS. SURVIVAL
+                        BUSINESS</span><span>ILLUSTRATIVE</span></div>
+                <svg viewBox="0 0 600 160" width="100%" height="160" role="img" aria-label="Growth trajectory chart">
+                    <line x1="0" y1="140" x2="600" y2="140" stroke="rgba(242,243,235,0.15)" />
+                    <path d="M0,120 C120,118 260,122 380,118 C460,116 540,112 600,110" fill="none"
+                        stroke="rgba(242,243,235,0.35)" stroke-width="2" stroke-dasharray="4 5" />
+                    <path d="M0,130 C90,110 180,95 270,78 C360,60 460,35 600,15" fill="none" stroke="#C89B3C"
+                        stroke-width="3" />
+                    <circle cx="600" cy="15" r="5" fill="#C89B3C" />
+                    <text x="500" y="8" fill="#E4C173" font-family="IBM Plex Mono" font-size="11">GROWTH</text>
+                    <text x="520" y="108" fill="rgba(242,243,235,0.4)" font-family="IBM Plex Mono"
+                        font-size="11">SURVIVAL</text>
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <div class="wrap journey">
+
+        <section class="stage reveal" data-num="01">
+            <div class="coach-benefits">
+                <div class="grid">
+                    <div>
+                        <div class="coach-block">
+                            <div class="avatar-ring">
+                                <img src="./images/Md.png" alt="Rajesh Gurusamy" />
+                            </div>
+                            <div>
+                                <h3>Rajesh Gurusamy</h3>
+                                <div class="role">India's Leading Business Success Coach</div>
+                            </div>
+                        </div>
+                        <div class="stat-line">Coaching your session personally for 4 hours — trained over
+                            <b>216,627</b> business owners in the last 6 years.
+                        </div>
+                        <div class="rating-strip">
+                            <div class="stars">★★★★★<span>★</span></div>
+                            <p><b>70,000+</b> people rated my programs<br>4.96 out of 5</p>
+                        </div>
+                    </div>
+
+                    <div class="benefit-panel">
+                        <h3>What happens when you join?</h3>
+                        <ul>
+                            <li><span class="chk">✓</span> Unlock the secrets to create time &amp; wealth in business
+                            </li>
+                            <li><span class="chk">✓</span> Learn the foundational activities that win in your business
+                            </li>
+                            <li><span class="chk">✓</span> Grow revenue and cashflow with a repeatable system</li>
+                            <li><span class="chk">✓</span> More profit, more freedom, more scale — guaranteed if you
+                                follow the exact steps covered</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="stage reveal date-stage" data-num="02">
+            <div class="date-panel">
+                <div>
+                    <h3>Starts on</h3>
+                    <div class="big-date"><span id="startDate"></span> · 09:00 AM – 01:00 PM</div>
+                    <div class="lang">Conducted in basic English</div>
+                    <button class="btn-primary"
+                        style="background:linear-gradient(180deg,var(--teal),#164039);color:var(--paper);"
+                        onclick="openRegister()">Register now at ₹199</button>
+                </div>
+                <div>
+                    <h3 style="text-align:right;">Register in next</h3>
+                    <div class="timer-row">
+                        <div class="timer-box"><span class="n" id="timerMinutes">15</span><span
+                                class="lbl">Minutes</span></div>
+                        <div class="timer-box"><span class="n" id="timerSeconds">00</span><span
+                                class="lbl">Seconds</span></div>
+                    </div>
+                    <div class="bonus-note">To unlock bonuses worth <b>₹6,487</b></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="stage reveal compare-stage" data-num="03">
+            <div class="eyebrow" style="margin-bottom:10px;">WHAT WILL CHANGE IN YOUR BUSINESS</div>
+            <h2 style="font-size:26px;margin-bottom:22px;">Survival business vs. growth business</h2>
+            <div class="compare-grid">
+                <div class="compare-col no">
+                    <h4>Survival business</h4>
+                    <ul>
+                        <li>— Owner is the bottleneck for every decision</li>
+                        <li>— Revenue depends on hours worked</li>
+                        <li>— No system to repeat what works</li>
+                        <li>— Cashflow is reactive, month to month</li>
+                    </ul>
+                </div>
+                <div class="compare-col yes">
+                    <h4>Growth business</h4>
+                    <ul>
+                        <li>— Runs on documented, repeatable systems</li>
+                        <li>— Revenue scales independent of your hours</li>
+                        <li>— A team executes without hand-holding</li>
+                        <li>— Cashflow is planned, not guessed</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="diagram-frame">
+                <img src="./images/ideology.png"
+                    alt="Ideology diagram: right psychology of running the business, leading to a business breakthrough" />
+            </div>
+        </section>
+
+        <section class="stage reveal learn-stage" data-num="04">
+            <div class="eyebrow" style="margin-bottom:10px;">3 HRS (2.5 HRS + 30 MIN BONUS)</div>
+            <h2 style="font-size:26px;margin-bottom:22px;">What you'll learn</h2>
+            <div class="learn-list">
+                <div class="learn-item">
+                    <div class="idx">01</div>
+                    <p>How to build a growth business rather than a survival business.</p>
+                </div>
+                <div class="learn-item">
+                    <div class="idx">02</div>
+                    <p>The characteristics that separate growth businesses from survival businesses.</p>
+                </div>
+                <div class="learn-item">
+                    <div class="idx">03</div>
+                    <p>The 3 reasons business owners get stuck in survival mode.</p>
+                </div>
+                <div class="learn-item">
+                    <div class="idx">04</div>
+                    <p>The focus areas to build a growth business — applicable to any industry or team size.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="stage reveal price-stage" data-num="05">
+            <div class="price-card">
+                <div class="value">Total value: <s>₹17,486</s> · Regular price: ₹1,999</div>
+                <div class="now">₹199</div>
+                <div class="reg">TODAY'S PRICE — ENTRY FEE, NOT THE VALUE OF THE PROGRAM</div>
+                <button class="btn-primary" onclick="openRegister()">Register now at ₹199</button>
+                <div class="timer-row">
+                    <div class="timer-box"><span class="n" id="timerMinutes2">15</span><span class="lbl">Minutes</span>
+                    </div>
+                    <div class="timer-box"><span class="n" id="timerSeconds2">00</span><span class="lbl">Seconds</span>
+                    </div>
+                </div>
+                <div class="note">Reserve your seat before the timer ends to unlock bonuses worth ₹6,487</div>
+            </div>
+        </section>
+
+        <section class="stage reveal meet-stage" data-num="06">
+            <div class="meet-head">
+                <div class="avatar-ring">
+                    <img src="./images/Md.png" alt="Dr Rajesh Gurusamy" />
+                </div>
+                <div>
+                    <h2 style="font-size:24px;">Meet your coach</h2>
+                    <div class="role" style="font-family:var(--mono);font-size:12.5px;color:var(--teal);">Dr Rajesh
+                        Gurusamy · India's Leading Business Success Coach</div>
+                </div>
+            </div>
+            <div class="stamp-grid">
+                <div class="stamp">
+                    <div class="n">16</div>
+                    <div class="d">Years training &amp; coaching</div>
+                </div>
+                <div class="stamp">
+                    <div class="n">50M</div>
+                    <div class="d">Entrepreneurs reached in 6 years</div>
+                </div>
+                <div class="stamp">
+                    <div class="n">500+</div>
+                    <div class="d">Seminars &amp; workshops run</div>
+                </div>
+                <div class="stamp">
+                    <div class="n">500k</div>
+                    <div class="d">Social media following</div>
+                </div>
+                <div class="stamp">
+                    <div class="n">100k</div>
+                    <div class="d">Paid customers</div>
+                </div>
+                <div class="stamp">
+                    <div class="n">18k</div>
+                    <div class="d">Live entrepreneurs community</div>
+                </div>
+                <div class="stamp">
+                    <div class="n">2,000+</div>
+                    <div class="d">Coaching clients</div>
+                </div>
+                <div class="stamp">
+                    <div class="n">190+</div>
+                    <div class="d">Industries worked with</div>
+                </div>
+                <div class="stamp">
+                    <div class="n">30+</div>
+                    <div class="d">In-house business coaches</div>
+                </div>
+                <div class="stamp">
+                    <div class="n">5</div>
+                    <div class="d">Countries trained in</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="stage reveal guarantee-stage" data-num="07">
+            <h2 style="font-size:26px;margin-bottom:22px;">Still not sure? We've got your back.</h2>
+            <div class="guarantee-grid">
+                <div class="seal">
+                    <div class="top">No Questions Asked</div>
+                    <div class="mid">100%</div>
+                    <div class="bot">Money-Back Guarantee</div>
+                </div>
+                <div>
+                    <p style="font-size:16px;color:var(--ink-soft);margin-bottom:18px;">Get this offer today for ₹199
+                        with a full money-back guarantee. Attend the session — if you don't find value for any reason,
+                        email us and we'll refund every rupee, no questions asked.</p>
+                    <button class="btn-primary" onclick="openRegister()">Register now at ₹199</button>
+                </div>
+            </div>
+            <div class="letter-card">
+                <div class="heading">A promise, in writing</div>
+                <p>Dear Friend's</p>
+                <p>I am here to help you grow your business, and to share insights that have impacted over 50 million
+                    people. I personally ensure everyone who attends my workshops gets more than they expected.</p>
+                <p>If, after attending, you still don't find enough value, I take complete ownership of that — and I
+                    promise a full refund of the ₹199 workshop fee. Simply email <a
+                        href="mailto:rajeshgursamy@gmail.com">rajeshgursamy@gmail.com</a> and my team will process your
+                    refund promptly.</p>
+                <div class="sign">Yours, Rajesh Gurusamy</div>
+            </div>
+        </section>
+
+        <section class="stage reveal faq-stage" data-num="08">
+            <h2 style="font-size:26px;margin-bottom:6px;">Frequently asked questions</h2>
+            <div class="accordion" id="faqAccordion">
+                <details>
+                    <summary>How will I get the link to attend the program? <span class="plus">+</span></summary>
+                    <div class="a-body">You'll get an email right after you register. Check spam and promotions tabs
+                        just in case it lands there.</div>
+                </details>
+                <details>
+                    <summary>How will I get the bonus items? <span class="plus">+</span></summary>
+                    <div class="a-body">Bonus 1 and 4 arrive right after you sign up. Bonus 2 is unlocked only if you
+                        attend and finish the seminar. Bonus 4 is delivered live, at the end.</div>
+                </details>
+                <details>
+                    <summary>Why does this program cost only ₹199? <span class="plus">+</span></summary>
+                    <div class="a-body">The fee secures your commitment to show up — it isn't the value of the program.
+                        Attend and judge the value for yourself.</div>
+                </details>
+                <details>
+                    <summary>Will I get a recording of the program? <span class="plus">+</span></summary>
+                    <div class="a-body">This is a live program with real-time training, so no recording is provided.
+                    </div>
+                </details>
+                <details>
+                    <summary>Why is the training during business hours? <span class="plus">+</span></summary>
+                    <div class="a-body">This is an investment in your business — when you learn, you grow. Training
+                        during business hours means you can implement what you learn immediately.</div>
+                </details>
+                <details>
+                    <summary>Who is this seminar ideal for? <span class="plus">+</span></summary>
+                    <div class="a-body">Entrepreneurs only. If you have an existing business — products, services, or a
+                        team — and aren't sure of your next step, this is for you.</div>
+                </details>
+                <details>
+                    <summary>Is this applicable to my industry? <span class="plus">+</span></summary>
+                    <div class="a-body">People from more than 190 industries have attended, and 99.3% said it applied to
+                        their business. Attend and find out for yourself.</div>
+                </details>
+                <details>
+                    <summary>Can I attend if I want to start a business but don't have one yet? <span
+                            class="plus">+</span></summary>
+                    <div class="a-body">No — this session is for owners of an existing business only.</div>
+                </details>
+                <details>
+                    <summary>What if I have questions about registration or attending? <span class="plus">+</span>
+                    </summary>
+                    <div class="a-body">Drop us a DM on Instagram — we're happy to help.</div>
+                </details>
+                <details>
+                    <summary>If I miss this session, can I attend again? <span class="plus">+</span></summary>
+                    <div class="a-body">Yes, you're welcome to attend a future session.</div>
+                </details>
+                <details>
+                    <summary>What should I keep handy during the webinar? <span class="plus">+</span></summary>
+                    <div class="a-body">Just an open mind and a notebook for taking plenty of notes.</div>
+                </details>
+                <details>
+                    <summary>Can I attend with my business partner(s)? <span class="plus">+</span></summary>
+                    <div class="a-body">Yes — it's preferred you attend together so you can learn side by side.</div>
+                </details>
+            </div>
+        </section>
+
+        <section class="stage reveal final-cta" data-num="09">
+            <h2>Reserve your seat before the timer runs out.</h2>
+            <button class="btn-primary" onclick="openRegister()">Register now at ₹199</button>
+        </section>
+
+    </div>
+
+    <footer class="foot">© Rajesh Gurusamy · Business Success Coach</footer>
+
+    <div class="enquiry" id="registerModal">
+        <div class="overlay" onclick="closeRegisterModal()"></div>
+        <form onsubmit="return false;" style="text-align:center;">
+            <!-- <button type="button" class="close-x" onclick="closeRegisterModal()" aria-label="Close">✕</button> -->
+            <h1>Reserve your seat</h1>
+            <div class="sub">You'll be taken to our registration form in a new tab.</div>
+            <div class="fields row">
+                <button type="button" class="btn-primary"
+                    style="background:var(--paper-dim);color:var(--ink-soft);box-shadow:none;"
+                    onclick="closeRegisterModal()">Close</button>
+                <button type="button" class="btn-primary" onclick="goToRegisterForm()">Open link</button>
+            </div>
+        </form>
+    </div>
+
+    <div class="sticky-bar">
+        <div>
+            <div class="price"><b>₹199</b> <s>₹1,999</s></div>
+            <div class="sub">Offer ends in 15 mins</div>
+        </div>
+        <button class="btn-primary" onclick="openRegister()" style="padding:13px 20px;font-size:15px;">Register
+            now</button>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
